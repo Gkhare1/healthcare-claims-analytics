@@ -1,0 +1,541 @@
+provider_id,provider_type,specialty,network_status,region
+P00001,Physician,Family Medicine,In-network,West
+P00002,Physician,Pediatrics,In-network,South
+P00003,Physician,Pediatrics,In-network,South
+P00004,Physician,Internal Medicine,In-network,North
+P00005,Physician,Dermatology,In-network,East
+P00006,Physician,Internal Medicine,In-network,South
+P00007,Physician,Orthopedics,In-network,North
+P00008,Physician,Psychiatry,Out-of-network,North
+P00009,Physician,Psychiatry,Out-of-network,North
+P00010,Physician,Internal Medicine,Out-of-network,West
+P00011,Physician,Pediatrics,In-network,East
+P00012,Physician,Cardiology,Out-of-network,West
+P00013,Physician,Endocrinology,In-network,East
+P00014,Physician,Internal Medicine,In-network,East
+P00015,Physician,Pulmonology,In-network,East
+P00016,Physician,Nephrology,In-network,East
+P00017,Physician,Psychiatry,Out-of-network,South
+P00018,Physician,Pulmonology,Out-of-network,East
+P00019,Physician,Dermatology,In-network,South
+P00020,Physician,Dermatology,In-network,East
+P00021,Physician,Internal Medicine,In-network,East
+P00022,Physician,Nephrology,In-network,East
+P00023,Physician,Endocrinology,In-network,South
+P00024,Physician,Family Medicine,In-network,East
+P00025,Physician,Pediatrics,In-network,South
+P00026,Physician,Endocrinology,In-network,North
+P00027,Physician,Pediatrics,In-network,South
+P00028,Physician,Dermatology,In-network,West
+P00029,Physician,Nephrology,In-network,North
+P00030,Physician,Family Medicine,In-network,North
+P00031,Physician,Pulmonology,In-network,East
+P00032,Physician,Cardiology,In-network,East
+P00033,Physician,Cardiology,In-network,West
+P00034,Physician,Internal Medicine,In-network,East
+P00035,Physician,Family Medicine,In-network,East
+P00036,Physician,Endocrinology,In-network,South
+P00037,Physician,Endocrinology,In-network,West
+P00038,Physician,Pulmonology,In-network,East
+P00039,Physician,Psychiatry,Out-of-network,West
+P00040,Physician,Nephrology,In-network,East
+P00041,Physician,Cardiology,In-network,West
+P00042,Physician,Dermatology,Out-of-network,West
+P00043,Physician,Family Medicine,In-network,South
+P00044,Physician,Nephrology,In-network,East
+P00045,Physician,Orthopedics,Out-of-network,West
+P00046,Physician,Family Medicine,In-network,West
+P00047,Physician,Nephrology,In-network,South
+P00048,Physician,Endocrinology,Out-of-network,East
+P00049,Physician,Family Medicine,In-network,East
+P00050,Physician,Psychiatry,In-network,South
+P00051,Physician,Family Medicine,In-network,North
+P00052,Physician,Cardiology,In-network,South
+P00053,Physician,Family Medicine,In-network,South
+P00054,Physician,Family Medicine,In-network,West
+P00055,Physician,Pediatrics,Out-of-network,West
+P00056,Physician,Pulmonology,In-network,East
+P00057,Physician,Pulmonology,In-network,North
+P00058,Physician,Endocrinology,In-network,South
+P00059,Physician,Orthopedics,Out-of-network,South
+P00060,Physician,Nephrology,In-network,West
+P00061,Physician,Cardiology,In-network,West
+P00062,Physician,Nephrology,Out-of-network,West
+P00063,Physician,Dermatology,In-network,West
+P00064,Physician,Psychiatry,Out-of-network,North
+P00065,Physician,Pediatrics,Out-of-network,North
+P00066,Physician,Internal Medicine,In-network,South
+P00067,Physician,Psychiatry,In-network,South
+P00068,Physician,Dermatology,In-network,North
+P00069,Physician,Family Medicine,In-network,South
+P00070,Physician,Cardiology,In-network,West
+P00071,Physician,Orthopedics,In-network,West
+P00072,Physician,Psychiatry,In-network,North
+P00073,Physician,Pulmonology,Out-of-network,South
+P00074,Physician,Pediatrics,In-network,East
+P00075,Physician,Nephrology,In-network,North
+P00076,Physician,Psychiatry,In-network,West
+P00077,Physician,Internal Medicine,In-network,East
+P00078,Physician,Family Medicine,In-network,North
+P00079,Physician,Internal Medicine,In-network,North
+P00080,Physician,Orthopedics,In-network,South
+P00081,Physician,Dermatology,Out-of-network,North
+P00082,Physician,Internal Medicine,In-network,South
+P00083,Physician,Nephrology,In-network,North
+P00084,Physician,Psychiatry,In-network,North
+P00085,Physician,Psychiatry,Out-of-network,West
+P00086,Physician,Internal Medicine,In-network,West
+P00087,Physician,Cardiology,Out-of-network,South
+P00088,Physician,Internal Medicine,In-network,South
+P00089,Physician,Dermatology,In-network,West
+P00090,Physician,Endocrinology,Out-of-network,West
+P00091,Physician,Pediatrics,In-network,North
+P00092,Physician,Pulmonology,Out-of-network,South
+P00093,Physician,Nephrology,In-network,West
+P00094,Physician,Cardiology,In-network,East
+P00095,Physician,Psychiatry,In-network,South
+P00096,Physician,Family Medicine,In-network,North
+P00097,Physician,Nephrology,In-network,East
+P00098,Physician,Orthopedics,In-network,South
+P00099,Physician,Nephrology,In-network,South
+P00100,Physician,Nephrology,In-network,East
+P00101,Physician,Dermatology,In-network,South
+P00102,Physician,Nephrology,In-network,East
+P00103,Physician,Nephrology,In-network,South
+P00104,Physician,Cardiology,In-network,South
+P00105,Physician,Internal Medicine,In-network,East
+P00106,Physician,Psychiatry,In-network,West
+P00107,Physician,Endocrinology,In-network,North
+P00108,Physician,Cardiology,In-network,South
+P00109,Physician,Pediatrics,In-network,West
+P00110,Physician,Internal Medicine,In-network,West
+P00111,Physician,Dermatology,In-network,North
+P00112,Physician,Pulmonology,In-network,South
+P00113,Physician,Cardiology,In-network,South
+P00114,Physician,Pediatrics,In-network,South
+P00115,Physician,Pulmonology,In-network,South
+P00116,Physician,Orthopedics,In-network,West
+P00117,Physician,Nephrology,In-network,West
+P00118,Physician,Dermatology,In-network,West
+P00119,Physician,Nephrology,In-network,South
+P00120,Physician,Nephrology,In-network,East
+P00121,Physician,Nephrology,In-network,East
+P00122,Physician,Dermatology,In-network,North
+P00123,Physician,Pulmonology,In-network,South
+P00124,Physician,Pulmonology,In-network,West
+P00125,Physician,Dermatology,In-network,North
+P00126,Physician,Nephrology,In-network,West
+P00127,Physician,Nephrology,In-network,South
+P00128,Physician,Orthopedics,In-network,North
+P00129,Physician,Dermatology,In-network,South
+P00130,Physician,Orthopedics,In-network,North
+P00131,Physician,Endocrinology,In-network,North
+P00132,Physician,Dermatology,In-network,East
+P00133,Physician,Nephrology,In-network,North
+P00134,Physician,Pediatrics,Out-of-network,East
+P00135,Physician,Nephrology,In-network,South
+P00136,Physician,Dermatology,In-network,South
+P00137,Physician,Pulmonology,In-network,North
+P00138,Physician,Dermatology,In-network,East
+P00139,Physician,Cardiology,In-network,North
+P00140,Physician,Pediatrics,In-network,West
+P00141,Physician,Internal Medicine,In-network,North
+P00142,Physician,Psychiatry,In-network,East
+P00143,Physician,Psychiatry,Out-of-network,South
+P00144,Physician,Psychiatry,In-network,North
+P00145,Physician,Family Medicine,In-network,South
+P00146,Physician,Pulmonology,In-network,East
+P00147,Physician,Pulmonology,In-network,West
+P00148,Physician,Internal Medicine,In-network,North
+P00149,Physician,Pulmonology,In-network,North
+P00150,Physician,Nephrology,In-network,North
+P00151,Physician,Pulmonology,Out-of-network,North
+P00152,Physician,Internal Medicine,In-network,East
+P00153,Physician,Nephrology,In-network,East
+P00154,Physician,Dermatology,In-network,North
+P00155,Physician,Nephrology,In-network,East
+P00156,Physician,Dermatology,In-network,East
+P00157,Physician,Pediatrics,In-network,South
+P00158,Physician,Psychiatry,In-network,South
+P00159,Physician,Pediatrics,In-network,North
+P00160,Physician,Endocrinology,In-network,East
+P00161,Physician,Orthopedics,Out-of-network,East
+P00162,Physician,Psychiatry,In-network,South
+P00163,Physician,Family Medicine,In-network,West
+P00164,Physician,Endocrinology,In-network,North
+P00165,Physician,Psychiatry,In-network,East
+P00166,Physician,Dermatology,In-network,South
+P00167,Physician,Pediatrics,In-network,East
+P00168,Physician,Family Medicine,In-network,South
+P00169,Physician,Nephrology,In-network,West
+P00170,Physician,Orthopedics,In-network,North
+P00171,Physician,Pulmonology,In-network,West
+P00172,Physician,Cardiology,In-network,West
+P00173,Physician,Family Medicine,In-network,East
+P00174,Physician,Psychiatry,In-network,South
+P00175,Physician,Pulmonology,In-network,North
+P00176,Physician,Psychiatry,In-network,East
+P00177,Physician,Psychiatry,In-network,South
+P00178,Physician,Internal Medicine,In-network,South
+P00179,Physician,Psychiatry,In-network,South
+P00180,Physician,Nephrology,In-network,East
+P00181,Physician,Internal Medicine,In-network,East
+P00182,Physician,Internal Medicine,In-network,North
+P00183,Physician,Pediatrics,In-network,South
+P00184,Physician,Family Medicine,In-network,West
+P00185,Physician,Pediatrics,In-network,North
+P00186,Physician,Family Medicine,In-network,North
+P00187,Physician,Endocrinology,In-network,South
+P00188,Physician,Pediatrics,In-network,South
+P00189,Physician,Pediatrics,In-network,North
+P00190,Physician,Cardiology,In-network,South
+P00191,Physician,Family Medicine,Out-of-network,East
+P00192,Physician,Family Medicine,In-network,West
+P00193,Physician,Nephrology,In-network,North
+P00194,Physician,Endocrinology,In-network,North
+P00195,Physician,Pulmonology,In-network,North
+P00196,Physician,Dermatology,In-network,East
+P00197,Physician,Pulmonology,In-network,South
+P00198,Physician,Cardiology,In-network,East
+P00199,Physician,Dermatology,In-network,South
+P00200,Physician,Cardiology,In-network,South
+P00201,Physician,Endocrinology,In-network,South
+P00202,Physician,Pulmonology,Out-of-network,North
+P00203,Physician,Pediatrics,In-network,North
+P00204,Physician,Pediatrics,In-network,South
+P00205,Physician,Psychiatry,In-network,North
+P00206,Physician,Endocrinology,In-network,West
+P00207,Physician,Cardiology,In-network,East
+P00208,Physician,Nephrology,Out-of-network,South
+P00209,Physician,Pediatrics,In-network,East
+P00210,Physician,Nephrology,In-network,West
+P00211,Physician,Psychiatry,In-network,North
+P00212,Physician,Psychiatry,In-network,North
+P00213,Physician,Internal Medicine,In-network,North
+P00214,Physician,Pulmonology,In-network,East
+P00215,Physician,Cardiology,In-network,East
+P00216,Physician,Dermatology,In-network,West
+P00217,Physician,Internal Medicine,In-network,West
+P00218,Physician,Nephrology,In-network,North
+P00219,Physician,Pulmonology,In-network,West
+P00220,Physician,Family Medicine,In-network,West
+P00221,Physician,Dermatology,In-network,South
+P00222,Physician,Cardiology,In-network,North
+P00223,Physician,Family Medicine,In-network,West
+P00224,Physician,Pediatrics,In-network,North
+P00225,Physician,Orthopedics,In-network,East
+P00226,Physician,Nephrology,In-network,North
+P00227,Physician,Endocrinology,In-network,East
+P00228,Physician,Internal Medicine,In-network,North
+P00229,Physician,Endocrinology,In-network,North
+P00230,Physician,Endocrinology,In-network,South
+P00231,Physician,Endocrinology,In-network,East
+P00232,Physician,Orthopedics,Out-of-network,West
+P00233,Physician,Cardiology,In-network,West
+P00234,Physician,Endocrinology,Out-of-network,West
+P00235,Physician,Dermatology,In-network,South
+P00236,Physician,Internal Medicine,In-network,North
+P00237,Physician,Nephrology,Out-of-network,West
+P00238,Physician,Endocrinology,In-network,East
+P00239,Physician,Psychiatry,In-network,North
+P00240,Physician,Pediatrics,In-network,West
+P00241,Physician,Pediatrics,In-network,East
+P00242,Physician,Nephrology,In-network,East
+P00243,Physician,Dermatology,In-network,North
+P00244,Physician,Family Medicine,In-network,North
+P00245,Physician,Cardiology,Out-of-network,East
+P00246,Physician,Dermatology,In-network,South
+P00247,Physician,Cardiology,In-network,North
+P00248,Physician,Nephrology,In-network,North
+P00249,Physician,Cardiology,In-network,East
+P00250,Physician,Psychiatry,In-network,South
+P00251,Physician,Psychiatry,In-network,West
+P00252,Physician,Pediatrics,Out-of-network,West
+P00253,Physician,Family Medicine,In-network,South
+P00254,Physician,Internal Medicine,In-network,South
+P00255,Physician,Nephrology,In-network,South
+P00256,Physician,Pediatrics,In-network,East
+P00257,Physician,Endocrinology,In-network,South
+P00258,Physician,Dermatology,In-network,East
+P00259,Physician,Orthopedics,In-network,North
+P00260,Physician,Pulmonology,In-network,North
+P00261,Physician,Orthopedics,In-network,North
+P00262,Physician,Internal Medicine,In-network,South
+P00263,Physician,Psychiatry,In-network,East
+P00264,Physician,Pulmonology,In-network,East
+P00265,Physician,Internal Medicine,In-network,West
+P00266,Physician,Internal Medicine,Out-of-network,South
+P00267,Physician,Orthopedics,Out-of-network,East
+P00268,Physician,Dermatology,In-network,East
+P00269,Physician,Family Medicine,In-network,West
+P00270,Physician,Psychiatry,In-network,South
+P00271,Physician,Pediatrics,In-network,North
+P00272,Physician,Pulmonology,In-network,West
+P00273,Physician,Orthopedics,In-network,South
+P00274,Physician,Orthopedics,In-network,East
+P00275,Physician,Dermatology,In-network,North
+P00276,Physician,Nephrology,In-network,South
+P00277,Physician,Nephrology,In-network,East
+P00278,Physician,Nephrology,In-network,East
+P00279,Physician,Pulmonology,In-network,South
+P00280,Physician,Nephrology,In-network,East
+P00281,Physician,Dermatology,In-network,North
+P00282,Physician,Internal Medicine,In-network,West
+P00283,Physician,Internal Medicine,Out-of-network,North
+P00284,Physician,Nephrology,In-network,South
+P00285,Physician,Pulmonology,In-network,East
+P00286,Physician,Orthopedics,In-network,West
+P00287,Physician,Internal Medicine,In-network,East
+P00288,Physician,Psychiatry,Out-of-network,East
+P00289,Physician,Endocrinology,In-network,East
+P00290,Physician,Pulmonology,Out-of-network,North
+P00291,Physician,Nephrology,In-network,South
+P00292,Physician,Orthopedics,In-network,East
+P00293,Physician,Nephrology,In-network,East
+P00294,Physician,Nephrology,Out-of-network,South
+P00295,Physician,Nephrology,In-network,West
+P00296,Physician,Psychiatry,In-network,East
+P00297,Physician,Orthopedics,In-network,West
+P00298,Physician,Internal Medicine,Out-of-network,East
+P00299,Physician,Internal Medicine,In-network,South
+P00300,Physician,Psychiatry,In-network,East
+P00301,Physician,Orthopedics,In-network,East
+P00302,Physician,Internal Medicine,In-network,South
+P00303,Physician,Family Medicine,Out-of-network,East
+P00304,Physician,Dermatology,In-network,South
+P00305,Physician,Psychiatry,In-network,North
+P00306,Physician,Pulmonology,In-network,West
+P00307,Physician,Dermatology,Out-of-network,East
+P00308,Physician,Dermatology,In-network,East
+P00309,Physician,Pulmonology,In-network,West
+P00310,Physician,Endocrinology,Out-of-network,South
+P00311,Physician,Pulmonology,In-network,South
+P00312,Physician,Cardiology,In-network,South
+P00313,Physician,Pediatrics,In-network,East
+P00314,Physician,Psychiatry,In-network,North
+P00315,Physician,Internal Medicine,Out-of-network,North
+P00316,Physician,Nephrology,In-network,East
+P00317,Physician,Endocrinology,In-network,West
+P00318,Physician,Orthopedics,In-network,North
+P00319,Physician,Cardiology,In-network,East
+P00320,Physician,Internal Medicine,In-network,North
+P00321,Physician,Family Medicine,In-network,West
+P00322,Physician,Orthopedics,In-network,East
+P00323,Physician,Nephrology,In-network,North
+P00324,Physician,Internal Medicine,In-network,South
+P00325,Physician,Pediatrics,In-network,South
+P00326,Physician,Dermatology,In-network,West
+P00327,Physician,Psychiatry,In-network,South
+P00328,Physician,Pediatrics,In-network,South
+P00329,Physician,Psychiatry,Out-of-network,West
+P00330,Physician,Orthopedics,In-network,South
+P00331,Physician,Psychiatry,In-network,North
+P00332,Physician,Dermatology,In-network,East
+P00333,Physician,Dermatology,In-network,South
+P00334,Physician,Dermatology,In-network,South
+P00335,Physician,Orthopedics,In-network,South
+P00336,Physician,Pulmonology,Out-of-network,East
+P00337,Physician,Pulmonology,In-network,North
+P00338,Physician,Pediatrics,Out-of-network,South
+P00339,Physician,Psychiatry,In-network,South
+P00340,Physician,Psychiatry,In-network,East
+P00341,Physician,Pulmonology,In-network,West
+P00342,Physician,Family Medicine,In-network,West
+P00343,Physician,Orthopedics,In-network,West
+P00344,Physician,Pulmonology,In-network,East
+P00345,Physician,Pulmonology,In-network,North
+P00346,Physician,Nephrology,In-network,West
+P00347,Physician,Endocrinology,In-network,South
+P00348,Physician,Internal Medicine,In-network,East
+P00349,Physician,Internal Medicine,In-network,North
+P00350,Physician,Psychiatry,In-network,South
+P00351,Physician,Cardiology,Out-of-network,East
+P00352,Physician,Family Medicine,In-network,East
+P00353,Physician,Orthopedics,In-network,North
+P00354,Physician,Endocrinology,In-network,West
+P00355,Physician,Family Medicine,Out-of-network,South
+P00356,Physician,Internal Medicine,In-network,West
+P00357,Physician,Internal Medicine,In-network,West
+P00358,Physician,Family Medicine,In-network,East
+P00359,Physician,Pediatrics,In-network,East
+P00360,Physician,Pulmonology,In-network,East
+P00361,Physician,Psychiatry,In-network,North
+P00362,Physician,Pulmonology,In-network,East
+P00363,Physician,Pediatrics,Out-of-network,South
+P00364,Physician,Endocrinology,In-network,South
+P00365,Physician,Pulmonology,Out-of-network,North
+P00366,Physician,Psychiatry,Out-of-network,West
+P00367,Physician,Orthopedics,In-network,South
+P00368,Physician,Cardiology,In-network,North
+P00369,Physician,Endocrinology,In-network,East
+P00370,Physician,Internal Medicine,In-network,South
+P00371,Physician,Endocrinology,In-network,West
+P00372,Physician,Pulmonology,In-network,South
+P00373,Physician,Dermatology,In-network,North
+P00374,Physician,Orthopedics,Out-of-network,North
+P00375,Physician,Nephrology,In-network,East
+P00376,Physician,Family Medicine,Out-of-network,South
+P00377,Physician,Endocrinology,In-network,South
+P00378,Physician,Endocrinology,In-network,East
+P00379,Physician,Dermatology,In-network,West
+P00380,Physician,Orthopedics,In-network,West
+P00381,Physician,Pediatrics,In-network,North
+P00382,Physician,Pediatrics,In-network,East
+P00383,Physician,Nephrology,In-network,West
+P00384,Physician,Nephrology,In-network,South
+P00385,Physician,Pediatrics,In-network,West
+P00386,Physician,Endocrinology,In-network,West
+P00387,Physician,Orthopedics,In-network,North
+P00388,Physician,Orthopedics,In-network,West
+P00389,Physician,Pulmonology,In-network,North
+P00390,Physician,Pediatrics,In-network,East
+P00391,Physician,Nephrology,In-network,East
+P00392,Physician,Dermatology,In-network,South
+P00393,Physician,Family Medicine,In-network,West
+P00394,Physician,Cardiology,Out-of-network,East
+P00395,Physician,Internal Medicine,In-network,South
+P00396,Physician,Cardiology,In-network,East
+P00397,Physician,Pulmonology,In-network,West
+P00398,Physician,Orthopedics,In-network,South
+P00399,Physician,Pulmonology,In-network,West
+P00400,Physician,Dermatology,Out-of-network,East
+P00401,Physician,Nephrology,In-network,South
+P00402,Physician,Orthopedics,In-network,South
+P00403,Physician,Nephrology,In-network,West
+P00404,Physician,Cardiology,In-network,West
+P00405,Physician,Nephrology,In-network,North
+P00406,Physician,Orthopedics,In-network,West
+P00407,Physician,Family Medicine,In-network,North
+P00408,Physician,Endocrinology,In-network,South
+P00409,Physician,Pulmonology,In-network,South
+P00410,Physician,Nephrology,In-network,West
+P00411,Physician,Nephrology,In-network,South
+P00412,Physician,Nephrology,In-network,West
+P00413,Physician,Family Medicine,Out-of-network,North
+P00414,Physician,Endocrinology,In-network,West
+P00415,Physician,Family Medicine,In-network,West
+P00416,Physician,Pediatrics,In-network,North
+P00417,Physician,Pediatrics,In-network,South
+P00418,Physician,Dermatology,In-network,North
+P00419,Physician,Dermatology,Out-of-network,North
+P00420,Physician,Pediatrics,In-network,North
+P00421,Physician,Cardiology,In-network,North
+P00422,Physician,Family Medicine,In-network,East
+P00423,Physician,Endocrinology,In-network,South
+P00424,Physician,Dermatology,In-network,North
+P00425,Physician,Pulmonology,In-network,North
+P00426,Physician,Cardiology,In-network,West
+P00427,Physician,Nephrology,In-network,North
+P00428,Physician,Internal Medicine,In-network,East
+P00429,Physician,Dermatology,In-network,West
+P00430,Physician,Cardiology,In-network,North
+P00431,Physician,Family Medicine,In-network,South
+P00432,Physician,Endocrinology,Out-of-network,North
+P00433,Physician,Cardiology,In-network,North
+P00434,Physician,Endocrinology,In-network,South
+P00435,Physician,Orthopedics,In-network,South
+P00436,Physician,Internal Medicine,Out-of-network,North
+P00437,Physician,Family Medicine,In-network,West
+P00438,Physician,Endocrinology,Out-of-network,East
+P00439,Physician,Pulmonology,In-network,East
+P00440,Physician,Pediatrics,In-network,South
+P00441,Physician,Pediatrics,In-network,East
+P00442,Physician,Orthopedics,In-network,East
+P00443,Physician,Orthopedics,Out-of-network,East
+P00444,Physician,Family Medicine,In-network,East
+P00445,Physician,Dermatology,In-network,North
+P00446,Physician,Family Medicine,In-network,South
+P00447,Physician,Pediatrics,In-network,South
+P00448,Physician,Cardiology,In-network,West
+P00449,Physician,Family Medicine,In-network,East
+P00450,Physician,Dermatology,In-network,South
+P00451,Physician,Family Medicine,In-network,South
+P00452,Physician,Pulmonology,In-network,North
+P00453,Physician,Endocrinology,In-network,South
+P00454,Physician,Endocrinology,In-network,West
+P00455,Physician,Psychiatry,In-network,East
+P00456,Physician,Psychiatry,In-network,West
+P00457,Physician,Endocrinology,In-network,West
+P00458,Physician,Pulmonology,In-network,East
+P00459,Physician,Nephrology,In-network,South
+P00460,Physician,Endocrinology,In-network,East
+P00461,Hospital,Hospital,In-network,North
+P00462,Hospital,Hospital,Out-of-network,West
+P00463,Hospital,Hospital,In-network,North
+P00464,Hospital,Hospital,In-network,West
+P00465,Hospital,Hospital,In-network,South
+P00466,Hospital,Hospital,In-network,North
+P00467,Hospital,Hospital,In-network,East
+P00468,Hospital,Hospital,In-network,North
+P00469,Hospital,Hospital,Out-of-network,South
+P00470,Hospital,Hospital,In-network,West
+P00471,Hospital,Hospital,In-network,West
+P00472,Hospital,Hospital,In-network,East
+P00473,Hospital,Hospital,In-network,East
+P00474,Hospital,Hospital,In-network,South
+P00475,Hospital,Hospital,Out-of-network,North
+P00476,Hospital,Hospital,Out-of-network,South
+P00477,Hospital,Hospital,In-network,South
+P00478,Hospital,Hospital,In-network,West
+P00479,Hospital,Hospital,In-network,East
+P00480,Hospital,Hospital,Out-of-network,South
+P00481,Hospital,Hospital,In-network,West
+P00482,Hospital,Hospital,In-network,South
+P00483,Hospital,Hospital,In-network,West
+P00484,Hospital,Hospital,In-network,North
+P00485,Hospital,Hospital,In-network,South
+P00486,Hospital,Hospital,In-network,South
+P00487,Hospital,Hospital,In-network,West
+P00488,Hospital,Hospital,In-network,North
+P00489,Hospital,Hospital,In-network,North
+P00490,Hospital,Hospital,In-network,South
+P00491,Hospital,Hospital,In-network,North
+P00492,Hospital,Hospital,Out-of-network,East
+P00493,Hospital,Hospital,In-network,North
+P00494,Hospital,Hospital,In-network,South
+P00495,Hospital,Hospital,In-network,West
+P00496,Hospital,Hospital,Out-of-network,South
+P00497,Hospital,Hospital,In-network,West
+P00498,Hospital,Hospital,In-network,North
+P00499,Hospital,Hospital,In-network,North
+P00500,Hospital,Hospital,In-network,North
+P00501,ASC,ASC,In-network,South
+P00502,ASC,ASC,In-network,East
+P00503,ASC,ASC,In-network,West
+P00504,ASC,ASC,In-network,North
+P00505,ASC,ASC,In-network,South
+P00506,ASC,ASC,In-network,South
+P00507,ASC,ASC,In-network,North
+P00508,ASC,ASC,In-network,West
+P00509,ASC,ASC,In-network,West
+P00510,ASC,ASC,Out-of-network,East
+P00511,ASC,ASC,In-network,West
+P00512,ASC,ASC,Out-of-network,South
+P00513,ASC,ASC,In-network,North
+P00514,ASC,ASC,In-network,South
+P00515,ASC,ASC,In-network,West
+P00516,ASC,ASC,In-network,West
+P00517,ASC,ASC,In-network,South
+P00518,ASC,ASC,In-network,South
+P00519,ASC,ASC,In-network,North
+P00520,ASC,ASC,In-network,North
+P00521,ASC,ASC,In-network,West
+P00522,ASC,ASC,In-network,South
+P00523,ASC,ASC,In-network,East
+P00524,ASC,ASC,In-network,East
+P00525,ASC,ASC,Out-of-network,West
+P00526,ASC,ASC,In-network,North
+P00527,ASC,ASC,Out-of-network,West
+P00528,ASC,ASC,Out-of-network,West
+P00529,ASC,ASC,In-network,North
+P00530,ASC,ASC,In-network,East
+P00531,ASC,ASC,Out-of-network,East
+P00532,ASC,ASC,In-network,West
+P00533,ASC,ASC,In-network,East
+P00534,ASC,ASC,In-network,South
+P00535,ASC,ASC,Out-of-network,East
+P00536,ASC,ASC,Out-of-network,South
+P00537,ASC,ASC,In-network,West
+P00538,ASC,ASC,In-network,North
+P00539,ASC,ASC,In-network,East
+P00540,ASC,ASC,In-network,East

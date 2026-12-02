@@ -1,0 +1,5 @@
+plan_type,member_months,admits_per_1000,avg_length_of_stay,days_per_1000,er_visits_per_1000,op_procedures_per_1000,office_visits_per_1000,allowed_per_admit,allowed_per_er_visit
+Commercial HMO,20685,48.7,3.71,181.0,233.2,609.7,5690.5,20050.0,2004.0
+Commercial PPO,32436,67.0,3.83,256.8,236.0,683.3,6227.5,18131.0,1976.0
+Medicaid,12481,55.8,3.41,190.4,234.6,629.8,6122.6,19512.0,1945.0
+Medicare Advantage,16549,145.7,3.49,508.3,495.3,1429.9,13825.1,18098.0,2060.0

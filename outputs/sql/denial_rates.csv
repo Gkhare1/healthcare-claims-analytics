@@ -1,0 +1,9 @@
+claim_type,network_status,adjudicated_claims,denial_rate,denied_billed_share
+Emergency,In-network,3276,0.0745,0.0764
+Emergency,Out-of-network,885,0.1932,0.2015
+Inpatient,In-network,793,0.0429,0.0418
+Inpatient,Out-of-network,219,0.1781,0.1839
+Outpatient,In-network,9083,0.0695,0.0716
+Outpatient,Out-of-network,2329,0.1941,0.2205
+Professional,In-network,90627,0.051,0.0507
+Professional,Out-of-network,13733,0.1747,0.1708

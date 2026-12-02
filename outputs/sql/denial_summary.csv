@@ -1,0 +1,9 @@
+denial_reason,claims,billed,share_of_adjudicated
+(not denied),112353,175943243.0,0.929
+Out-of-network,2272,5868402.0,0.0188
+Coding error,1264,2049290.0,0.0105
+Timely filing,1261,1767842.0,0.0104
+Eligibility,1170,1429044.0,0.0097
+Medical necessity,1154,1361589.0,0.0095
+Duplicate,1122,1429994.0,0.0093
+No prior authorization,349,4027336.0,0.0029

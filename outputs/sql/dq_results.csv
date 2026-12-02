@@ -1,0 +1,9 @@
+rule_id,rule,failed,total
+DQ-01,Claim member exists in membership,0,124671
+DQ-02,Service date falls within member eligibility,30,124671
+DQ-03,Received date is on or after service date,0,124671
+DQ-04,Paid amount does not exceed allowed amount,0,124671
+DQ-05,Denied claims have zero paid and a denial reason,0,8592
+DQ-06,Header allowed equals sum of line allowed,0,124671
+DQ-07,Inpatient claims have a DRG and length of stay,0,1067
+DQ-08,"No exact duplicate claims (member, provider, date, type, billed)",45,124671

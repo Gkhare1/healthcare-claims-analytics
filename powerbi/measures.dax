@@ -1,0 +1,78 @@
+// =====================================================================
+// Health plan claims - DAX measures
+// Tables (powerbi/data/): fact_claims, fact_member_months, dim_member,
+// dim_provider, dim_month (with completion_factor), provider_anomaly_scores
+// Expected values: powerbi/expected-values.md
+// =====================================================================
+
+// ---------- Exposure and revenue ----------
+Member Months = COUNTROWS ( fact_member_months )
+
+Premium = SUM ( fact_member_months[premium] )
+
+// ---------- Claims cost ----------
+Billed = SUM ( fact_claims[billed_amount] )
+
+Allowed = SUM ( fact_claims[allowed_amount] )
+
+Paid = SUM ( fact_claims[paid_amount] )
+
+Member Cost Share = SUM ( fact_claims[member_cost_share] )
+
+Allowed PMPM = DIVIDE ( [Allowed], [Member Months] )
+
+Paid PMPM = DIVIDE ( [Paid], [Member Months] )
+
+// ---------- Loss ratio ----------
+Loss Ratio (reported) = DIVIDE ( [Paid], [Premium] )
+
+// Paid grossed up for claims not yet paid, month by month (IBNR).
+// completion_factor comes from the chain-ladder analysis in Python.
+Paid (completed) =
+SUMX (
+    VALUES ( dim_month[service_month] ),
+    DIVIDE ( [Paid], CALCULATE ( MAX ( dim_month[completion_factor] ) ) )
+)
+
+IBNR = [Paid (completed)] - [Paid]
+
+Loss Ratio (completed) = DIVIDE ( [Paid (completed)], [Premium] )
+
+// ---------- Utilization (annualized per 1,000 members) ----------
+Inpatient Admits =
+CALCULATE ( COUNTROWS ( fact_claims ), fact_claims[claim_type] = "Inpatient", fact_claims[claim_status] = "Paid" )
+
+Admits per 1,000 = DIVIDE ( [Inpatient Admits], [Member Months] ) * 12000
+
+ER Visits =
+CALCULATE ( COUNTROWS ( fact_claims ), fact_claims[claim_type] = "Emergency", fact_claims[claim_status] = "Paid" )
+
+ER Visits per 1,000 = DIVIDE ( [ER Visits], [Member Months] ) * 12000
+
+Average Length of Stay =
+CALCULATE ( AVERAGE ( fact_claims[los_days] ), fact_claims[claim_type] = "Inpatient", fact_claims[claim_status] = "Paid" )
+
+Allowed per Admit = DIVIDE ( CALCULATE ( [Allowed], fact_claims[claim_type] = "Inpatient" ), [Inpatient Admits] )
+
+// ---------- Operations ----------
+Adjudicated Claims =
+CALCULATE ( COUNTROWS ( fact_claims ), fact_claims[claim_status] IN { "Paid", "Denied" } )
+
+Denied Claims = CALCULATE ( COUNTROWS ( fact_claims ), fact_claims[claim_status] = "Denied" )
+
+Denial Rate = DIVIDE ( [Denied Claims], [Adjudicated Claims] )
+
+Avg Days to Adjudicate =
+CALCULATE ( AVERAGE ( fact_claims[days_to_adjudicate] ), fact_claims[claim_status] IN { "Paid", "Denied" } )
+
+% Adjudicated within 30 days =
+DIVIDE (
+    CALCULATE ( [Adjudicated Claims], fact_claims[days_to_adjudicate] <= 30 ),
+    [Adjudicated Claims]
+)
+
+Pending Claims = CALCULATE ( COUNTROWS ( fact_claims ), fact_claims[claim_status] = "Pending" )
+
+// ---------- Network ----------
+Out-of-network share of allowed =
+DIVIDE ( CALCULATE ( [Allowed], dim_provider[network_status] = "Out-of-network" ), [Allowed] )
